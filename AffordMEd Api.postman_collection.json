@@ -1,0 +1,27 @@
+{
+	"info": {
+		"_postman_id": "21f50f85-19e9-48a0-b031-81daad61da72",
+		"name": "AffordMEd Api",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48572625",
+		"_collection_link": "https://blowmymindy-5044245.postman.co/workspace/Sahil-Sharma's-Workspace~fc842be6-88be-42de-8e5a-8929710a6b04/collection/48572625-21f50f85-19e9-48a0-b031-81daad61da72?action=share&source=collection_link&creator=48572625"
+	},
+	"item": [
+		{
+			"name": "Get ALL Prodcuts",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Get Single Products",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
